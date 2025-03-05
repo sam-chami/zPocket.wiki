@@ -1,4 +1,8 @@
-## Description
+## Acronyms
+* CM: Compute Module
+* BBQ10KB: BlackBerry Q10 Keyboard
+
+## Overview
 This is a pocket device which fits a compute module and mini PCIe module. The compute module it's designed around is the Raspberry Pi Compute Module 5 Lite. The non-Lite module could be used, but you would lose the ability to use an SD card. This CM has a maximum of 8 GB of RAM, and a pretty powerful processor, which is well-supported with Linux thanks to the work of the Pi community.
 
 The mini PCIe slot can be used for a modem like the EC25, which has GPS and 4G LTE support. I was also thinking of trying a LoRa radio or Iridium satellite module, they would probably work.
@@ -21,3 +25,8 @@ The Battery Management is done with a charging chip that maxes out at 3A and a g
 - [MT3608L Step-Up converter](https://www.lcsc.com/datasheet/lcsc_datasheet_2201121530_XI-AN-Aerosemi-Tech-MT3608L_C2932326.pdf)
 - [TPS61169 Backlight driver](https://www.ti.com/product/TPS61169?dcmp=dsproject&hqs=#tech-docs)
 - [TPS63805 Buck-Boost converter](https://www.ti.com/product/TPS63805?dcmp=dsproject&hqs=#tech-docs)
+
+## FUSB302B-D (USB-C) 
+It is connected over I2C to the CM, and monitors the USB-C CC lines, this is primarily used to change the USB-C mode from device to host, depending on the situation.
+
+## LIS2MDL Magnetometer
