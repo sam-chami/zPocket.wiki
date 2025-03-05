@@ -1,5 +1,3 @@
-# Welcome to the zPocket wiki!
-
 ## Description
 This is a pocket device which fits a compute module and mini PCIe module. The compute module it's designed around is the Raspberry Pi Compute Module 5 Lite. The non-Lite module could be used, but you would lose the ability to use an SD card. This CM has a maximum of 8 GB of RAM, and a pretty powerful processor, which is well-supported with Linux thanks to the work of the Pi community.
 
