@@ -10,4 +10,4 @@
 * 3.3v power and 24v backlight (50mA)
 * PWM controlled brightness. 
 ### Schematic
-![Display 40 pin RGB connector schematic](img/DPI.png)
+![Display 40 pin RGB connector schematic](https://raw.githubusercontent.com/sam-chami/zPocket/refs/heads/master/img/DPI.png)
