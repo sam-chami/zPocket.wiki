@@ -17,6 +17,7 @@ The Battery Management is done with a charging chip that maxes out at 3A and a g
 
 ## Parts and their datasheets:
 - [Raspberry Pi Compute Module 5](https://datasheets.raspberrypi.com/cm5/cm5-datasheet.pdf)
+- [TL040HDS20CT 4 inch Display](https://www.adafruit.com/product/5794)
 - [Atmega16U4](https://ww1.microchip.com/downloads/en/DeviceDoc/Atmel-7766-8-bit-AVR-ATmega16U4-32U4_Datasheet.pdf)
 - [BQ24295 Charging IC](https://www.ti.com/lit/ds/symlink/bq24295.pdf?ts=1740411193689&ref_url=https%253A%252F%252Fwww.ti.com%252Fproduct%252FBQ24295)
 - [BQ27426 Battery Gauge](https://www.ti.com/lit/gpn/bq27426)
@@ -30,3 +31,6 @@ The Battery Management is done with a charging chip that maxes out at 3A and a g
 It is connected over I2C to the CM, and monitors the USB-C CC lines, this is primarily used to change the USB-C mode from device to host, depending on the situation.
 
 ## LIS2MDL Magnetometer
+* 3 axis magnetometer
+* 50 gauss sensitivity
+* Support in the Linux kernel.
