@@ -34,3 +34,6 @@ It is connected over I2C to the CM, and monitors the USB-C CC lines, this is pri
 * 3 axis magnetometer
 * 50 gauss sensitivity
 * Support in the Linux kernel.
+
+## License
+All of the Hardware is licensed under CERN-OHL-S. This includes the PCB and the case. This Documentation is licensed under CC BY 4.0.
