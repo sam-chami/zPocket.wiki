@@ -32,8 +32,12 @@ It is connected over I2C to the CM, and monitors the USB-C CC lines, this is pri
 
 ## LIS2MDL Magnetometer
 * 3 axis magnetometer
-* 50 gauss sensitivity
+* 50 Gauss sensitivity
 * Support in the Linux kernel.
+
+#Antennas
+There is an SMA female connector on the top side of the device. This improves reception compared to an internal antenna, and allows the user to choose a different antenna, depending on the use case.
 
 ## License
 All of the Hardware is licensed under CERN-OHL-S. This includes the PCB and the case. This Documentation is licensed under CC BY 4.0.
+
