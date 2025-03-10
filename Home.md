@@ -7,7 +7,7 @@ This is a pocket device which fits a compute module and mini PCIe module. The co
 
 The mini PCIe slot can be used for a modem like the EC25, which has GPS and 4G LTE support. I was also thinking of trying a LoRa radio or Iridium satellite module, they would probably work.
 
-The BlackBerry Q10 Keyboard is driven with an ATmega16u. It also monitors the volume buttons.
+The BlackBerry Q10 Keyboard is driven with an ATmega32u. It also monitors the volume buttons.
 
 The card tray allows you to use an SD card and a SIM card.
 
@@ -18,7 +18,7 @@ The Battery Management is done with a charging chip that maxes out at 3A and a g
 ## Parts and their datasheets:
 - [Raspberry Pi Compute Module 5](https://datasheets.raspberrypi.com/cm5/cm5-datasheet.pdf)
 - [TL040HDS20CT 4 inch Display](https://www.adafruit.com/product/5794)
-- [Atmega16U4](https://ww1.microchip.com/downloads/en/DeviceDoc/Atmel-7766-8-bit-AVR-ATmega16U4-32U4_Datasheet.pdf)
+- [Atmega32U4](https://ww1.microchip.com/downloads/en/DeviceDoc/Atmel-7766-8-bit-AVR-ATmega16U4-32U4_Datasheet.pdf)
 - [BQ24295 Charging IC](https://www.ti.com/lit/ds/symlink/bq24295.pdf?ts=1740411193689&ref_url=https%253A%252F%252Fwww.ti.com%252Fproduct%252FBQ24295)
 - [BQ27426 Battery Gauge](https://www.ti.com/lit/gpn/bq27426)
 - [FUSB302B-D USB-C controller](https://www.onsemi.com/pdf/datasheet/fusb302b-d.pdf)
