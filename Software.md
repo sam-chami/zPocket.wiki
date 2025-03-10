@@ -4,6 +4,9 @@
 To build it you need to:
 
 ### Install dependencies
+```
+sysprof accountsservice at-spi2-core bash cairo dconf gcc-libs gcr-4 gdk-pixbuf2 gjs glib2 glibc gnome-autoar gnome-desktop-4 gnome-session graphene gsettings-desktop-schemas gtk4 hicolor-icon-theme json-glib libadwaita libcanberra-pulse libgdm libgirepository libglvnd libgweather-4 libibus libical libnm libnma-gtk4 libpipewire libpulse libsecret libsoup3 libx11 libxfixes pango polkit systemd-libs unzip upower webkitgtk-6.0 asciidoc bash-completion evolution-data-server gi-docgen git glib2-devel gnome-keybindings gobject-introspection meson sassc xorg-server-xvfb
+```
 
 ### Clone the Repositories
 
